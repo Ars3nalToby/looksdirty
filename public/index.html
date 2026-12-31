@@ -76,7 +76,7 @@
     ><img id="poster" alt="" fetchpriority="high" draggable="false" />
     <script>
       /* first paint: last place, its photo and its details, before any of the game has loaded */
-      (()=>{const d=document,W=window;let h={};try{const L=localStorage;for(const k of Object.keys(L))if(k.startsWith('fringe-')){const n='rinse-'+k.slice(7);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));L.removeItem(k)}}catch{}try{h=JSON.parse(localStorage.getItem('rinse-home'))||{}}catch{}const k=h.k??16,p=d.getElementById('poster');p.dataset.k=k;p.src='img/'+(innerWidth>innerHeight&&(innerWidth>=800||innerHeight<500)?'w':innerHeight<innerWidth*1.85?'s':'p')+k+'.webp';
+      (()=>{const d=document,W=window;let h={};try{const L=localStorage;for(const k of Object.keys(L))if(k.startsWith('fringe-')){const n='rinse-'+k.slice(7);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));L.removeItem(k)}}catch{}try{h=JSON.parse(localStorage.getItem('rinse-home'))||{}}catch{}const k=h.k??16,p=d.getElementById('poster');p.dataset.k=k;p.src='img/'+(innerWidth>innerHeight&&(innerWidth>=800||innerHeight<500)?'w':innerHeight<innerWidth*1.85?'s':'p')+k+'.webp?2';
       d.addEventListener('click',e=>{if(W.__ok)return;const b=e.target.closest('button');if(b){W.__tap=b;if(b.id==='bGo')b.textContent='Getting ready…'}},true);
       W.__first=()=>{const $=i=>d.getElementById(i);if(h.name){$('jobN').textContent=h.name;$('jobS').textContent=h.s;$('jobS').className=h.s==='New'?'new':'';$('jobP').textContent=h.p;$('bGo').textContent=h.go;$('bGo').dataset.p=h.pay;$('cash').textContent=h.cash}
       for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.m===(h.m||'path'));for(const b of $('way').children)b.setAttribute('aria-pressed',b.dataset.w===(h.way||'zen'))}})()
