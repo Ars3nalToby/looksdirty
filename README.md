@@ -12,6 +12,7 @@ Play: https://looksdirty.vercel.app
 | --- | --- |
 | `public/index.html` | The page, menus and styles |
 | `public/app.js` | The game, in its built (compressed) form |
+| `public/ui.js` | Scroll arrows, Esc key and other page helpers (readable) |
 | `public/petdata.js` | Shapes for the pets |
 | `public/img`, `public/font` | Pictures and typeface |
 | `vercel.json` | Security headers and caching |
