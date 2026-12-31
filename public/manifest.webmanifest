@@ -1,0 +1,40 @@
+{
+  "name": "Looks Dirty",
+  "short_name": "Looks Dirty",
+  "description": "Looks dirty? Fix it. A relaxing 3D cleaning game: blast driveways, wash muddy cars and rugs, bathe the dogs and hose down a Brisbane ferry. Free, no sign-up.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "background_color": "#11291f",
+  "theme_color": "#11291f",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
