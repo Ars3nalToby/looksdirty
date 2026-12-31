@@ -47,6 +47,17 @@
 #turn{z-index:1}
 #tabs button{min-width:40px}
 #cmp:has(~#snap:not([hidden])){visibility:hidden}
+/* iPhone: buttons start right under the clock, and any strip iOS leaves at the bottom blends into the toolbar */
+@media (orientation:portrait) and (max-width:599px){#hud{padding-top:calc(var(--st) + 4px)}#side{top:calc(var(--st) + 92px)}#combo{top:calc(var(--st) + 92px)}#toast{top:calc(var(--st) + 142px)}}
+.short{min-height:calc(100% + env(safe-area-inset-top))}
+.strip #tray{background:linear-gradient(#0c100e00,#0c100ed9 55%,#0c100e)}
+.strip #menu{background:linear-gradient(#0c100e00,#0c100eb8 120px,#0c100e)}
+.strip #done{background:linear-gradient(#0c100e00,#0c100ee0 45%,#0c100e)}
+.strip #load{background:linear-gradient(#0a0d0c30 30%,#0c100e 90%)}
+.strip :is(.sheet:not(#done),.page){background:#0c100e}
+.strip #settings .bar,.strip .page .back{background:#0c100e}
+.strip #cmp div:not(.two){background:linear-gradient(#0c100e00,#0c100ed8 45%,#0c100e)}
+.strip .more{background:linear-gradient(#0c100e00,#0c100e 88%)}
 /* music list is long, so it gets its own lines */
 .tunes{flex-direction:column;align-items:stretch;gap:2px;padding:14px 0 8px}
 .tunes .seg{flex-wrap:wrap;margin-left:-9px;column-gap:6px}
