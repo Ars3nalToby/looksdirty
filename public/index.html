@@ -69,6 +69,8 @@
 #pmore{display:grid;grid-template-columns:1fr 1fr}#pmore .alt{height:46px}#snapI{max-height:36vh}#snap h2,#pause h2,#write h2{font-size:28px}#snap p{margin:0 0 6px}}
 @media (max-height:420px) and (orientation:landscape){#card{zoom:.6;margin-bottom:10px}#done .alt{height:42px;min-height:42px;font-size:18px}#done .go,#snap .go{height:48px}#done{padding-top:4px}#bCmp{margin-bottom:2px}#write .alt{height:42px;min-height:42px;font-size:18px;margin-top:4px!important}#write .two{margin-top:0}#write p{display:none}#word{height:48px;margin:8px 0}#write .go{height:48px}}
 @media (max-height:610px) and (orientation:portrait){#snapI{max-height:40vh}}
+@media (orientation:landscape){body:has(#done:not([hidden])) #toast{left:76%;max-width:42vw}}
+#way{gap:clamp(12px,4vw,22px)}#way button{white-space:nowrap}
 </style>
   </head>
   <body>
@@ -121,7 +123,7 @@
       </div>
       <button class="go" id="bGo" data-p="$50">Start blasting</button>
       <div id="way" role="group" aria-label="How to play">
-        <button data-w="zen">Unwind</button><button data-w="classic">Classic</button><button data-w="rush">Rush</button>
+        <button data-w="zen">Unwind</button><button data-w="classic">Classic</button><button data-w="rush">Rush</button><button data-w="tank">Tank</button><button data-w="paws">Paws</button>
       </div>
       <p id="wayT">No clock and no score. Just water.</p>
       <nav id="nav" aria-label="More">
@@ -351,7 +353,7 @@
       </div>
       <div class="lf" style="border-top:1px solid var(--line);padding-top:14px">
         <label for="lift">Water lands <b id="liftV"></b> above your finger</label
-        ><input type="range" id="lift" min="0" max="140" step="2" />
+        ><input type="range" id="lift" min="60" max="220" step="2" />
       </div>
       <p id="homeTip" hidden>To play full screen, tap Share, then Add to Home Screen.</p>
       <h3>Graphics</h3>
